@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Dönerie | Premium Et Döner Catering</title>
+    <meta name="description" content="Düğün, kurumsal etkinlik ve özel davetleriniz için premium et döner catering hizmeti.">
+    <script>document.documentElement.classList.add('js');</script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Open Graph / Twitter -->
+    <meta property="og:title" content="Dönerie | Premium Et Döner Catering" />
+    <meta property="og:description" content="Düğün, kurumsal etkinlik ve özel davetleriniz için premium et döner catering hizmeti." />
+    <meta property="og:image" content="https://cdn.abacus.ai/images/ad57052c-990d-4473-8114-66dbe0870fc5.png" />
+    <meta property="og:url" content="https://www.example.com/" />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Dönerie | Premium Et Döner Catering" />
+    <meta name="twitter:description" content="Düğün, kurumsal etkinlik ve özel davetleriniz için premium et döner catering hizmeti." />
+    <meta name="twitter:image" content="https://cdn.abacus.ai/images/ad57052c-990d-4473-8114-66dbe0870fc5.png" />
+
+    <!-- Favicon -->
+    <link rel="icon" href="/favicon.ico" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+
+    <!-- LocalBusiness JSON-LD -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "name": "Dönerie",
+      "description": "Düğün, kurumsal etkinlik ve özel davetler için premium et döner catering hizmeti.",
+      "telephone": "+90 555 123 45 67",
+      "url": "https://www.example.com/",
+      "logo": "https://cdn.abacus.ai/images/ad57052c-990d-4473-8114-66dbe0870fc5.png",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Adresiniz burada",
+        "addressLocality": "İlçe",
+        "addressRegion": "İl",
+        "postalCode": "00000",
+        "addressCountry": "TR"
+      },
+      "openingHours": ["Mo-Su 09:00-22:00"],
+      "sameAs": [
+        "https://www.instagram.com/yourprofile",
+        "https://www.facebook.com/yourpage"
+      ],
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "41.0000",
+        "longitude": "28.0000"
+      }
+    }
+    </script>
+    <style>
+        :root {
+            --bg-center:   #590f0f;
+            --bg-mid:      #470b0b;
+            --bg-deep:     #2e0606;
+            --bg-deepest:  #1c0404;
+            --gold:        #c9a24e;
+            --gold-bright: #e0c179;
+            --gold-muted:  #8a6a3a;
+            --gold-dim:    rgba(201,162,78,0.28);
+            --cream:       #f3ead9;
+            --cream-dim:   #d8c3a0;
+            --surface:        rgba(46, 16, 16, 0.46);
+            --surface-strong: rgba(56, 20, 20, 0.72);
+            --surface-border: rgba(201,162,78,0.24);
+            --radius-sm: 4px;
+            --radius-md: 10px;
+            --radius-lg: 20px;
+            --font-display: 'Cormorant Garamond', 'Georgia', serif;
+            --font-body: 'Inter', sans-serif;
+            --ease: cubic-bezier(0.22, 1, 0.36, 1);
+            --container: 1220px;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+
+        body {
+            font-family: var(--font-body);
+            background: radial-gradient(circle at 50% 0%, var(--bg-center) 0%, var(--bg-mid) 32%, var(--bg-deep) 68%, var(--bg-deepest) 100%) fixed;
+            color: var(--cream);
+            line-height: 1.6;
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        ::selection { background: var(--gold); color: var(--bg-deepest); }
+        a, button { font-family: inherit; }
+        :focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; border-radius: 2px; }
+        img, svg { display: block; max-width: 100%; }
+
+        .container {
+            max-width: var(--container);
+            width: 100%;
+            margin: 0 auto;
+            padding: 0 2rem;
+            position: relative;
+            z-index: 2;
+        }
+
+        .eyebrow {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            color: var(--gold);
+            font-family: var(--font-body);
+            font-size: 0.78rem;
+            font-weight: 600;
+            letter-spacing: 5px;
+            text-transform: uppercase;
+            margin-bottom: 1.1rem;
+        }
+        .eyebrow::before {
+            content: '';
+            width: 30px; height: 1px;
+            background: var(--gold-muted);
+        }
+
+        .reveal { transition: opacity 0.9s var(--ease), transform 0.9s var(--ease); }
+        .js .reveal { opacity: 0; transform: translateY(36px); }
+        .reveal.visible { opacity: 1; transform: translateY(0); }
+
+        .stagger > * { transition: opacity 0.7s var(--ease), transform 0.7s var(--ease); }
+        .js .stagger > * { opacity: 0; transform: translateY(28px); }
+        .stagger.visible > * { opacity: 1; transform: translateY(0); }
+        .stagger.visible > *:nth-child(1) { transition-delay: 0.05s; }
+        .stagger.visible > *:nth-child(2) { transition-delay: 0.13s; }
+        .stagger.visible > *:nth-child(3) { transition-delay: 0.21s; }
+        .stagger.visible > *:nth-child(4) { transition-delay: 0.29s; }
+        .stagger.visible > *:nth-child(5) { transition-delay: 0.37s; }
+
+        /* ===== BRAND ICON ===== */
+        .nav-logo-icon { perspective: 260px; }
+        .doner-rotor {
+            transform-origin: 100px 121px;
+            transform-box: view-box;
+            transform-style: preserve-3d;
+            animation: doner-spin var(--spin-duration, 7s) linear infinite;
+            will-change: transform;
+        }
+        @keyframes doner-spin {
+            from { transform: rotateY(0deg); }
+            to   { transform: rotateY(360deg); }
+        }
+
+        /* ===== NAVBAR ===== */
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: fixed;
+            top: 0; left: 0;
+            width: 100%;
+            z-index: 100;
+            background: rgba(20, 5, 5, 0.65);
+            backdrop-filter: blur(24px);
+            -webkit-backdrop-filter: blur(24px);
+            border-bottom: 1px solid var(--surface-border);
+            transition: background 0.4s var(--ease), box-shadow 0.4s var(--ease);
+        }
+        .navbar.scrolled {
+            background: rgba(16, 4, 4, 0.92);
+            box-shadow: 0 4px 30px rgba(0,0,0,0.4);
+        }
+        .navbar-inner {
+            max-width: var(--container);
+            width: 100%;
+            margin: 0 auto;
+            padding: 1.05rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .nav-logo {
+            display: flex; align-items: center; gap: 0.7rem;
+            text-decoration: none; color: inherit;
+        }
+        .nav-logo-icon { width: 40px; height: 40px; color: var(--gold); flex-shrink: 0; }
+        .nav-logo-text {
+            font-family: var(--font-display);
+            font-size: 1.7rem; font-weight: 700;
+            color: var(--cream); letter-spacing: 2px; line-height: 1;
+        }
+        .nav-logo-sub {
+            display: block; font-family: var(--font-body);
+            font-size: 0.56rem; font-weight: 600;
+            letter-spacing: 3.5px; color: var(--gold); margin-top: 3px;
+        }
+        .nav-links { display: flex; gap: 2.4rem; list-style: none; }
+        .nav-links a {
+            color: var(--cream-dim); text-decoration: none;
+            font-weight: 500; font-size: 0.95rem; letter-spacing: 0.3px;
+            transition: color 0.3s var(--ease);
+            position: relative; padding-bottom: 4px;
+        }
+        .nav-links a::after {
+            content: ''; position: absolute; bottom: -2px; left: 0;
+            width: 0; height: 1px; background: var(--gold);
+            transition: width 0.35s var(--ease);
+        }
+        .nav-links a:hover, .nav-links a:focus-visible { color: var(--cream); }
+        .nav-links a:hover::after, .nav-links a:focus-visible::after { width: 100%; }
+        .nav-actions { display: flex; align-items: center; gap: 1.2rem; }
+        .nav-toggle {
+            display: none; width: 40px; height: 40px;
+            border: none; background: transparent;
+            color: var(--gold); cursor: pointer;
+            align-items: center; justify-content: center;
+        }
+        .nav-toggle svg { width: 24px; height: 24px; }
+
+        /* ===== BUTTONS ===== */
+        .btn {
+            display: inline-flex; align-items: center; justify-content: center;
+            gap: 0.6rem; font-weight: 600; font-size: 0.86rem;
+            letter-spacing: 1.6px; text-transform: uppercase;
+            text-decoration: none; border-radius: var(--radius-md);
+            border: 1px solid transparent; padding: 0.85rem 1.9rem;
+            cursor: pointer;
+            transition: transform 0.35s var(--ease), box-shadow 0.35s var(--ease), background 0.35s var(--ease);
+        }
+        .btn--outline {
+            border-color: var(--gold);
+            background: rgba(201,162,78,0.08);
+            color: var(--gold);
+        }
+        .btn--outline:hover {
+            background: rgba(201,162,78,0.16);
+            transform: translateY(-2px);
+        }
+        .btn--solid {
+            background: linear-gradient(135deg, var(--gold-bright), var(--gold));
+            color: var(--bg-deepest);
+            box-shadow: 0 10px 28px rgba(201,162,78,0.28);
+        }
+        .btn--solid:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 16px 36px rgba(201,162,78,0.42);
+        }
+        .btn--full { width: 100%; }
+        .btn--loading { pointer-events: none; opacity: 0.75; }
+
+        /* ===== HERO ===== */
+        .hero {
+            min-height: 100vh;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            position: relative;
+            overflow: hidden;
+        }
+        .hero-left {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            padding: 10rem 4rem 6rem 0;
+            padding-left: calc((100vw - var(--container)) / 2 + 2rem);
+            position: relative;
+            z-index: 2;
+            background: linear-gradient(to right, rgba(20, 4, 4, 0.97) 0%, rgba(20, 4, 4, 0.92) 70%, transparent 100%);
+        }
+        .hero-right { position: relative; overflow: hidden; }
+        .hero-video {
+            width: 100%; height: 100%; object-fit: cover; object-position: center 45%;
+            filter: saturate(1.12) contrast(1.06) brightness(0.92);
+        }
+        .hero h1 {
+            font-family: var(--font-display); font-size: 5rem; font-weight: 700;
+            color: var(--cream); line-height: 1.08; margin-bottom: 1.6rem;
+        }
+        .hero h1 em { font-style: italic; color: var(--gold); }
+        .hero .slogan {
+            font-family: var(--font-display); font-size: 1.3rem; font-style: italic;
+            color: var(--cream-dim); margin-bottom: 2.6rem; border-left: 2px solid var(--gold-muted); padding-left: 1.2rem;
+        }
+
+        /* ===== SERVICE CARDS ===== */
+        .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 1.6rem; }
+        .service-card {
+            background: var(--surface); border: 1px solid var(--surface-border);
+            border-radius: var(--radius-md); padding: 2.6rem 1.8rem; text-align: center;
+            transition: all 0.45s var(--ease);
+        }
+        .service-card:hover { transform: translateY(-8px); border-color: var(--gold); background: var(--surface-strong); }
+        .service-icon svg { width: 46px; height: 46px; stroke: var(--gold); fill: none; margin-bottom: 1.4rem; }
+
+        /* ===== GALLERY ===== */
+        .gallery-track { display: flex; gap: 1.2rem; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 1rem; }
+        .gallery-card {
+            flex: 0 0 320px; scroll-snap-align: start; position: relative;
+            border-radius: var(--radius-md); overflow: hidden; aspect-ratio: 9/16;
+            border: 1px solid var(--surface-border);
+        }
+        .gallery-card video { width: 100%; height: 100%; object-fit: cover; }
+        .gallery-card-label { position: absolute; bottom: 1.1rem; left: 1.1rem; z-index: 3; }
+        .gallery-card-tag {
+            background: rgba(12,2,2,0.75); border: 1px solid var(--gold-dim);
+            padding: 0.32rem 0.7rem; font-size: 0.65rem; font-weight: 600;
+            color: var(--gold); text-transform: uppercase; border-radius: 4px; display: inline-block;
+        }
+
+        /* ===== CONTACT FORM ===== */
+        .contact-wrapper { display: grid; grid-template-columns: 0.85fr 1.15fr; gap: 2.4rem; }
+        .quote-form, .contact-info {
+            background: var(--surface); border: 1px solid var(--surface-border);
+            padding: 2.6rem; border-radius: var(--radius-lg);
+        }
+        input, select, textarea {
+            width: 100%; background: rgba(255,255,255,0.04); border: 1px solid var(--surface-border);
+            padding: 0.85rem 1.1rem; color: var(--cream); margin-top: 0.5rem; border-radius: var(--radius-sm);
+        }
+        input:focus { border-color: var(--gold); outline: none; }
+        .form-message {
+            margin-top: 1.1rem; padding: 0.9rem; border: 1px solid var(--gold);
+            background: rgba(201,162,78,0.1); color: var(--gold); display: none;
+        }
+        .form-message.show { display: block; }
+
+        /* Responsive */
+        @media (max-width: 1080px) {
+            .hero { grid-template-columns: 1fr; }
+            .hero-left { padding: 9rem 2rem 5rem; }
+            .hero-right { position: absolute; inset: 0; z-index: 0; opacity: 0.5; }
+            .contact-wrapper { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+        <symbol id="icon-doner" viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width="3">
+            <g class="doner-rotor"><path d="M100,70 C118,78 130,100 136,130 C140,148 138,162 122,172 L78,172 C62,162 60,148 64,130 C70,100 82,78 100,70 Z"/></g>
+        </symbol>
+        <symbol id="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/>
+        </symbol>
+    </svg>
+
+    <nav class="navbar" id="navbar">
+        <div class="navbar-inner">
+            <a href="#" class="nav-logo">
+                <svg class="nav-logo-icon"><use href="#icon-doner"/></svg>
+                <span>
+                    <span class="nav-logo-text">Dönerie</span>
+                    <span class="nav-logo-sub">CATERING</span>
+                </span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#hakkimizda">Hakkımızda</a></li>
+                <li><a href="#hizmetler">Hizmetler</a></li>
+                <li><a href="#sahadan">Sahadan</a></li>
+                <li><a href="#iletisim">İletişim</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="#teklif" class="btn btn--solid">Teklif Al</a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-left">
+            <div class="eyebrow">Premium Et Döner Catering</div>
+            <h1>Lezzetin<br><em>Ustalıkla</em><br>Buluştuğu Yer</h1>
+            <p class="slogan">"Lezzetin, emeğin ve ustalığın birleştiği bir yolculuk."</p>
+            <div class="hero-actions">
+                <a href="#teklif" class="btn btn--solid">Özel Teklif Alın</a>
+            </div>
+        </div>
+        <div class="hero-right">
+            <video class="hero-video" autoplay loop muted playsinline poster="https://cdn.abacus.ai/images/ad57052c-990d-4473-8114-66dbe0870fc5.png">
+                <source src="https://res.cloudinary.com/nag7yy7o/video/upload/v1783382844/doner-video.mp4.mp4_lvestg.mp4" type="video/mp4">
+            </video>
+        </div>
+    </section>
+
+    <div class="container">
+        <!-- Hizmetler -->
+        <section id="hizmetler" class="reveal">
+            <div class="eyebrow">Hizmetlerimiz</div>
+            <h2 style="font-family:var(--font-display); font-size:3rem; margin-bottom:2rem;">Organizasyonlar</h2>
+            <div class="services-grid stagger">
+                <div class="service-card">
+                    <div class="service-icon"><svg viewBox="0 0 24 24"><path d="M1 18c0-4.4 3.6-8 8-8h6c4.4 0 8 3.6 8 8"/></svg></div>
+                    <h3>Düğün</h3>
+                    <p>En mutlu gününüzde lezzet şöleni.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="14" rx="2"/></svg></div>
+                    <h3>Kurumsal</h3>
+                    <p>Profesyonel ikram çözümleri.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/></svg></div>
+                    <h3>Özel Davet</h3>
+                    <p>Sizin yerinizde, taze pişirim.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sahadan -->
+        <section id="sahadan" class="reveal">
+            <div class="eyebrow">Görüntüler</div>
+            <h2 style="font-family:var(--font-display); font-size:3rem; margin-bottom:2rem;">Sahadan</h2>
+            <div class="gallery-track">
+                <div class="gallery-card">
+                    <video autoplay loop muted playsinline><source src="https://res.cloudinary.com/nag7yy7o/video/upload/v1783375958/gs_25.%C5%9Famp_vlotf8.mp4" type="video/mp4"></video>
+                    <div class="gallery-card-label"><div class="gallery-card-tag">Kutlama</div></div>
+                </div>
+                <div class="gallery-card">
+                    <video autoplay loop muted playsinline><source src="https://res.cloudinary.com/nag7yy7o/video/upload/v1783376021/y%C4%B1lmaz_mor_kanzn3.mp4" type="video/mp4"></video>
+                    <div class="gallery-card-label"><div class="gallery-card-tag">VIP</div></div>
+                </div>
+                <div class="gallery-card">
+                    <video autoplay loop muted playsinline><source src="https://res.cloudinary.com/nag7yy7o/video/upload/v1783376182/bah%C3%A7e_par_gi4rng.mp4" type="video/mp4"></video>
+                    <div class="gallery-card-label"><div class="gallery-card-tag">Bahçe</div></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- İletişim -->
+        <section id="iletisim" class="reveal">
+            <div class="eyebrow">İletişim</div>
+            <h2 style="font-family:var(--font-display); font-size:3rem; margin-bottom:2rem;">Bize Ulaşın</h2>
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <h3>Dönerie İletişim</h3>
+                    <p style="margin: 1rem 0;">+90 555 123 45 67</p>
+                    <p>info@donerie.com</p>
+                    <p style="margin-top:2rem; color:var(--cream-dim);">Etkinlikleriniz için en az 50 kişilik gruplara profesyonel hizmet sağlıyoruz.</p>
+                </div>
+                <div class="quote-form" id="teklif">
+                    <form id="teklifForm" action="https://formspree.io/f/mojogaqv" method="POST">
+                        <div class="form-group">
+                            <label>Ad Soyad</label>
+                            <input type="text" name="name" required placeholder="Adınız">
+                        </div>
+                        <div class="form-group">
+                            <label>Telefon</label>
+                            <input type="tel" name="phone" required placeholder="05XX XXX XX XX">
+                        </div>
+                        <div class="form-group">
+                            <label>Misafir Sayısı</label>
+                            <input type="number" name="guests" min="50" required placeholder="En az 50">
+                        </div>
+                        <div class="form-group">
+                            <label>Mesajınız</label>
+                            <textarea name="message" rows="3" placeholder="Notlarınız..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn--solid btn--full" style="margin-top:1rem;">Gönder</button>
+                        <div id="formMesaj" class="form-message">Mesajınız başarıyla iletildi!</div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <script>
+        // Form Gönderim İşlemi
+        const form = document.getElementById('teklifForm');
+        const formMesaj = document.getElementById('formMesaj');
+
+        form.addEventListener('submit', async function(e) {
+            e.preventDefault();
+            const btn = form.querySelector('button');
+            btn.disabled = true;
+            btn.textContent = 'Gönderiliyor...';
+
+            const data = new FormData(form);
+            const response = await fetch(form.action, {
+                method: 'POST',
+                body: data,
+                headers: { 'Accept': 'application/json' }
+            });
+
+            if (response.ok) {
+                formMesaj.classList.add('show');
+                form.reset();
+                btn.textContent = 'Gönderildi';
+            } else {
+                alert('Bir hata oluştu, lütfen tekrar deneyin.');
+                btn.disabled = false;
+                btn.textContent = 'Teklif İste';
+            }
+        });
+
+        // Scroll Reveal Basit Mantık
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) entry.target.classList.add('visible');
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+    </script>
+</body>
+</html>
